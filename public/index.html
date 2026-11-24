@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- EDIT: app name + description -->
+  <title>MyApp – Download for Android</title>
+  <meta name="description" content="Download the latest MyApp test build for Android.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img class="app-icon" src="icon.svg" alt="" width="96" height="96">
+      <!-- EDIT: app name + short description -->
+      <h1>MyApp</h1>
+      <p class="tagline">A short description of what MyApp does. Test builds are distributed here directly, without the Play Store.</p>
+
+      <a id="download" class="btn" href="https://drive.google.com/uc?export=download&id=13PKry6yI8CPzXZsiXn0rGsuEAT-MhI7E">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1zM5 19a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1z"/></svg>
+        <span>Download APK</span>
+      </a>
+      <p id="meta" class="meta">Loading version info…</p>
+      <p id="desktop-note" class="note" hidden>
+        You're not on an Android device. Open this page on your Android phone to install the app.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>What's new <span id="version-badge" class="badge"></span></h2>
+      <ul id="changelog" class="changelog"><li>—</li></ul>
+      <details id="history" hidden>
+        <summary>Previous versions</summary>
+        <div id="history-list"></div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>How to install</h2>
+      <ol class="steps">
+        <li>Tap <strong>Download APK</strong> above. If your browser warns that the file may be harmful, tap <strong>Download anyway</strong>.</li>
+        <li>When it finishes, open the downloaded file from the notification or your <strong>Downloads</strong> folder.</li>
+        <li>If Android asks, tap <strong>Settings</strong>, turn on <strong>Allow from this source</strong> (“Install unknown apps”) for your browser, then go back.</li>
+        <li>Tap <strong>Install</strong>, or <strong>Update</strong> if you already have the app.</li>
+      </ol>
+      <p class="hint">If Play Protect shows a warning, tap <strong>More details → Install anyway</strong>. This happens because the app isn't from the Play Store.</p>
+    </section>
+
+    <footer class="foot">
+      <span id="sha" class="sha"></span>
+    </footer>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

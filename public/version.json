@@ -1,0 +1,19 @@
+{
+  "latestVersionCode": 1,
+  "latestVersionName": "1.0.0",
+  "apkUrl": "https://drive.google.com/uc?export=download&id=13PKry6yI8CPzXZsiXn0rGsuEAT-MhI7E",
+  "websiteUrl": "https://your-project.vercel.app/",
+  "changelog": "First test release",
+  "forceUpdate": false,
+  "releaseDate": "2026-11-24",
+  "apkSizeBytes": 108171543,
+  "sha256": "b16655493493f4b37c5ea46015764e6addea06aaae2093a03ea55eeecf068b5f",
+  "releases": [
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "releaseDate": "2026-11-24",
+      "changelog": "First test release"
+    }
+  ]
+}

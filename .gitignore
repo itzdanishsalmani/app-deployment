@@ -1,0 +1,14 @@
+node_modules/
+.vercel/
+.DS_Store
+*.tmp
+
+# NEVER commit signing keys
+*.jks
+*.keystore
+keystore.properties
+
+# Android build artifacts
+*.apk
+public/downloads/
+

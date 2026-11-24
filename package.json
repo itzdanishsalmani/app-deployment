@@ -1,0 +1,15 @@
+{
+  "name": "app-download-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static download page + update-check API for a sideloaded Android app",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "release": "node scripts/release.mjs",
+    "deploy": "npx vercel --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
