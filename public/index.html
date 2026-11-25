@@ -3,55 +3,77 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <!-- EDIT: app name + description -->
-  <title>MyApp – Download for Android</title>
-  <meta name="description" content="Download the latest MyApp test build for Android.">
-  <meta name="theme-color" content="#0f766e">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Download WiseMinds</title>
+  <meta name="description" content="Download the latest WiseMinds app for Android.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="wrap">
-    <header class="hero">
-      <img class="app-icon" src="icon.svg" alt="" width="96" height="96">
-      <!-- EDIT: app name + short description -->
-      <h1>MyApp</h1>
-      <p class="tagline">A short description of what MyApp does. Test builds are distributed here directly, without the Play Store.</p>
+  <header class="nav">
+    <a class="brand" href="./">
+      <span class="brand-mark"><img src="logo.png" alt="" width="64" height="64"></span>
+      <span class="brand-name">WiseMinds</span>
+    </a>
+    <!-- EDIT each release -->
+    <span class="nav-version">v1.0.0</span>
+  </header>
 
-      <a id="download" class="btn" href="https://drive.google.com/uc?export=download&id=13PKry6yI8CPzXZsiXn0rGsuEAT-MhI7E">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1zM5 19a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1z"/></svg>
-        <span>Download APK</span>
+  <main class="hero">
+    <section class="copy">
+      <span class="eyebrow">New update available</span>
+      <h1>Learning,<br><span>made simple.</span></h1>
+      <p class="lead">Homework, tests and progress for students and teachers, all in one app.</p>
+
+      <p class="dl-label">Download the App</p>
+      <!-- EDIT each release: download link -->
+      <a class="store-badge" href="https://drive.google.com/uc?export=download&id=13PKry6yI8CPzXZsiXn0rGsuEAT-MhI7E">
+        <svg class="android" aria-hidden="true" viewBox="0 0 24 24" width="30" height="30"><path fill="#3DDC84" d="M17.6 9.48l1.84-3.18a.5.5 0 0 0-.87-.5l-1.86 3.22A11.4 11.4 0 0 0 12 8.1c-1.7 0-3.3.33-4.71.92L5.43 5.8a.5.5 0 0 0-.87.5L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+        <span class="badge-text">
+          <small>Download for</small>
+          <strong>Android</strong>
+        </span>
       </a>
-      <p id="meta" class="meta">Loading version info…</p>
-      <p id="desktop-note" class="note" hidden>
-        You're not on an Android device. Open this page on your Android phone to install the app.
-      </p>
-    </header>
-
-    <section class="card">
-      <h2>What's new <span id="version-badge" class="badge"></span></h2>
-      <ul id="changelog" class="changelog"><li>—</li></ul>
-      <details id="history" hidden>
-        <summary>Previous versions</summary>
-        <div id="history-list"></div>
-      </details>
+      <!-- EDIT each release: version and size -->
+      <p class="dl-meta">Version 1.0.0 · 103 MB · Open the file, then tap <b>Install</b>.</p>
     </section>
 
-    <section class="card">
-      <h2>How to install</h2>
-      <ol class="steps">
-        <li>Tap <strong>Download APK</strong> above. If your browser warns that the file may be harmful, tap <strong>Download anyway</strong>.</li>
-        <li>When it finishes, open the downloaded file from the notification or your <strong>Downloads</strong> folder.</li>
-        <li>If Android asks, tap <strong>Settings</strong>, turn on <strong>Allow from this source</strong> (“Install unknown apps”) for your browser, then go back.</li>
-        <li>Tap <strong>Install</strong>, or <strong>Update</strong> if you already have the app.</li>
-      </ol>
-      <p class="hint">If Play Protect shows a warning, tap <strong>More details → Install anyway</strong>. This happens because the app isn't from the Play Store.</p>
-    </section>
+    <section class="art" aria-hidden="true">
+      <div class="blob blob-a"></div>
+      <div class="pill pill-a"></div>
+      <div class="pill pill-b"></div>
+      <div class="dots"></div>
 
-    <footer class="foot">
-      <span id="sha" class="sha"></span>
-    </footer>
+      <div class="phone">
+        <div class="phone-top">
+          <span class="pt-mark"><img src="logo.png" alt="" width="44" height="44"></span>
+          <span>WiseMinds</span>
+        </div>
+        <div class="phone-body">
+          <div class="p-hero">
+            <span class="p-label">Class pulse</span>
+            <span class="p-big">82%</span>
+            <div class="p-bar"><i></i></div>
+          </div>
+          <div class="p-row"><span class="p-ic ic-sage"></span><span class="p-line"></span></div>
+          <div class="p-row"><span class="p-ic ic-saffron"></span><span class="p-line short"></span></div>
+          <div class="p-row"><span class="p-ic ic-clay"></span><span class="p-line"></span></div>
+        </div>
+      </div>
+
+      <div class="float float-a">
+        <span class="f-ic f-sage">✓</span>
+        <span><b>Homework done</b><small>Science · Ch 4</small></span>
+      </div>
+      <div class="float float-b">
+        <span class="f-ic f-saffron">★</span>
+        <span><b>Top score</b><small>95 / 100</small></span>
+      </div>
+    </section>
   </main>
-  <script src="app.js" defer></script>
 </body>
 </html>
